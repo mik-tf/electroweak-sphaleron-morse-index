@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q40 (primary); 35P15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25677694](https://doi.org/10.5281/zenodo.25677694). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -515,7 +515,7 @@ In the literature on electroweak sphalerons [KM84; Yaf89; BK90; CLMW90; BJ94], t
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/electroweak-sphaleron-morse-index; the archived DOI is added in version 1.0.1. The top-level `Makefile` provides the replay commands:
+The code and data are archived at https://github.com/mik-tf/electroweak-sphaleron-morse-index (DOI: 10.5281/zenodo.25677694). The top-level `Makefile` provides the replay commands:
 
 ```text
 make c99 ubsan parity  # strict C99, UBSan, -O0/-O2 300-slab parity

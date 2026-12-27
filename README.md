@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-27. (DOI to be added)
+Version 1.0.1, 2026-12-27. (DOI: [10.5281/zenodo.25677694](https://doi.org/10.5281/zenodo.25677694))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677694.svg)](https://doi.org/10.5281/zenodo.25677694)
 
 We prove that in static three-dimensional SU(2)-Higgs theory at zero Weinberg mixing angle, for every real Higgs-to-W mass ratio `rho = m_H / m_W` in `[1.4, 1.7]` (containing the physical electroweak ratio near `1.55781`), a smooth Klinkhamer-Manton hedgehog sphaleron `(A, phi)` exists on `[0, infinity)`, continues uniquely across 300 exact rational slabs inside archived eight-dimensional shooting boxes, is a critical point of the full energy on the affine space `(A, phi) + H^1`, and has exact physical Morse index 1 and exact physical kernel dimension 6 modulo infinitesimal gauge transformations.
 
@@ -40,7 +42,7 @@ The C99 certifier compiles with zero diagnostics under `gcc -std=c99 -pedantic-e
 
 ## Cite as
 
-Michaël Perreault, *Certified Morse Index One of the Three-Dimensional SU(2)-Higgs Sphaleron for Mass Ratios in [1.4, 1.7]*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Certified Morse Index One of the Three-Dimensional SU(2)-Higgs Sphaleron for Mass Ratios in [1.4, 1.7]*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -25,7 +25,7 @@ header_title: "Why does the electroweak sphaleron have only one way down?"
 
 **Keywords.** electroweak sphaleron; Klinkhamer-Manton sphaleron; Morse index; saddle point; interval arithmetic; formal verification.
 
-*Version 1.0, 2026-12-27. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25677694](https://doi.org/10.5281/zenodo.25677694). This text is licensed under CC BY 4.0.*
 
 # A mountain pass in field space {#sec.pass}
 
