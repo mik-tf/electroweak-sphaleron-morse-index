@@ -1,0 +1,60 @@
+cd lean && set -e && \
+  echo "=== LEAN SOURCE SHA-256 DIGESTS ===" && \
+  sha256sum lean-toolchain lakefile.toml Sphaleron.lean Sphaleron/Algebra.lean Sphaleron/TailBound.lean Sphaleron/GhostSplit.lean Sphaleron/MorseIndex.lean AxiomsCheck.lean && \
+  echo "=== LEAN VERSION ===" && \
+  lake env lean --version && \
+  echo "=== LAKE BUILD ===" && \
+  lake build && \
+  echo "=== LEANCHECKER ===" && \
+  for m in Sphaleron.Algebra Sphaleron.TailBound Sphaleron.GhostSplit Sphaleron.MorseIndex Sphaleron; do \
+    lake env leanchecker $m || exit 1; \
+    echo "leanchecker $m: PASS (exit 0)"; \
+  done && \
+  echo "=== AXIOMS CHECK ===" && \
+  lake env lean AxiomsCheck.lean
+=== LEAN SOURCE SHA-256 DIGESTS ===
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+71589c7d2c512f381be0ebfc58520c8a75821d0d26be80c78207bf94e337255e  lakefile.toml
+71671dacd8f049d8262da96cbd526b655efc5be1331f549bdcdc5094c680d4b7  Sphaleron.lean
+196246651817f7432c5788eb0b7f29895b19e00b1a360aa80d1fbf7ffc241f98  Sphaleron/Algebra.lean
+c307e0bdd777edadc269b019d59971275ae6306c4acdc2f1bba85afb98286452  Sphaleron/TailBound.lean
+417c31cfa5c8cc04172c95f1c0cc9c31953537f469e05374a7a5cd588feeca8a  Sphaleron/GhostSplit.lean
+d88d8dddb516628fd8120f3906e0736eeeefac7c9747599e295eca025da9874a  Sphaleron/MorseIndex.lean
+ef20decf9d1e502b1025e7faa0e19a81213ec352746705dd0fd022cf0a6b365c  AxiomsCheck.lean
+=== LEAN VERSION ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== LAKE BUILD ===
+Build completed successfully (12 jobs).
+=== LEANCHECKER ===
+leanchecker Sphaleron.Algebra: PASS (exit 0)
+leanchecker Sphaleron.TailBound: PASS (exit 0)
+leanchecker Sphaleron.GhostSplit: PASS (exit 0)
+leanchecker Sphaleron.MorseIndex: PASS (exit 0)
+leanchecker Sphaleron: PASS (exit 0)
+=== AXIOMS CHECK ===
+'Sphaleron.comm_twoT_01' depends on axioms: [propext]
+'Sphaleron.comm_twoT_twoR' depends on axioms: [propext]
+'Sphaleron.higgs_gf_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.custodial_vac_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.custodial_cov_deriv_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.higgs_Tperp_sq_eq_half' depends on axioms: [propext]
+'Sphaleron.gauge_Tperp_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.block_dims_sum' does not depend on any axioms
+'Sphaleron.max_block_dim_le_seven' depends on axioms: [propext]
+'Sphaleron.Q_k0e_exact' does not depend on any axioms
+'Sphaleron.Q_k0o_exact' does not depend on any axioms
+'Sphaleron.Q_k1e_exact' does not depend on any axioms
+'Sphaleron.Q_k1o_exact' does not depend on any axioms
+'Sphaleron.Q_k2e_exact' does not depend on any axioms
+'Sphaleron.translation_zero_mode_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.tail_margin_K5_int' does not depend on any axioms
+'Sphaleron.OrderedRing.tail_threshold_all_K_ge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.OrderedRing.reverse_triangle_quad' does not depend on any axioms
+'Sphaleron.GhostSplitData.kernel_eq_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.GhostSplitData.neg_mode_projects_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.GhostSplitData.neg_subspace_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.codim_one_no_2d_neg_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.inverse_riccati_crossing_positive' does not depend on any axioms
+'Sphaleron.block_counts_exact' depends on axioms: [propext, Quot.sound]
+'Sphaleron.sphaleron_morse_index_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphaleron.main_morse_index_one' depends on axioms: [propext, Classical.choice, Quot.sound]

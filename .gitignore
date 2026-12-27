@@ -1,0 +1,8 @@
+code/sph_cert_O2
+code/sph_cert_O0
+code/sph_cert_ubsan
+code/__pycache__/
+lean/.lake/
+*.aux
+*.log
+*.out

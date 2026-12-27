@@ -1,0 +1,10 @@
+=== NEGATIVE-CONTROL SABOTAGE TESTS (ALL 8 MUST REJECT WITH REASON & g_bad=0) ===
+  [S1] c1 < 4.05 (false): status=CERT_ERR_C1_LDL g_bad=0 expected=CERT_ERR_C1_LDL ok=1
+  [S2] pointwise K=2 even (false): status=CERT_ERR_PT_LDL g_bad=0 expected=CERT_ERR_PT_LDL ok=1
+  [S3] K=0 even 0-crossings at +0.5 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S4] K=0 even lower bound >= -2.40 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S5] K=0 even 1-crossing at -3.00 mW^2 (false): status=CERT_ERR_RIC_SWITCH_INERTIA g_bad=0 expected=CERT_ERR_RIC_SWITCH_INERTIA ok=1
+  [S6] K=1 even 1-crossing at -0.10 mW^2 (false): status=CERT_ERR_RIC_SWITCH_INERTIA g_bad=0 expected=CERT_ERR_RIC_SWITCH_INERTIA ok=1
+  [S7] K=1 odd 0-crossings at +0.50 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S8] K=2 even 0-crossings at +1.20 mW^2 (false): status=CERT_ERR_TAIL_INF_POT g_bad=0 expected=CERT_ERR_TAIL_INF_POT ok=1
+SABOTAGE SUMMARY: 8 / 8 rejected with exact expected reason and g_bad=0 (required: 8 / 8)

@@ -1,0 +1,3 @@
+C99 replay parity summary (full archived record in results/c99_parity_record.txt):
+FMA=0 hwsqrt=0 x87=0 libm=0
+PARITY_OK: -O0 == -O2 byte-identical, SHA-256 8aaad273bd33b222729663a14014ce2ad446160e14f3df1fdfa56eb0acd3c940

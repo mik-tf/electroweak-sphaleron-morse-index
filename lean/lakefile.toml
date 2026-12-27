@@ -1,0 +1,6 @@
+name = "sphaleron_morse_index"
+version = "0.1.0"
+defaultTargets = ["Sphaleron"]
+
+[[lean_lib]]
+name = "Sphaleron"

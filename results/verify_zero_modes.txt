@@ -1,0 +1,12 @@
+Algebra check PASSED: [Ta,Ta]=Ta, [Ra,Ra]=Ra, [Ta,Ra]=0, max(T_perp^2) = 2
+[PASS] K=1 ODD 5-block exact translation zero-mode residual ||-y'' + V y||_inf = 1.50343e-51
+[PASS] Custodial chi_inf = omega - 2(omega.n)n satisfies omega.R n = chi_inf.T n and D_i^vac chi_inf = 0 to <1e-48 (opposite sign rejected)
+Algebra check PASSED: [Ta,Ta]=Ta, [Ra,Ra]=Ra, [Ta,Ra]=0, max(T_perp^2) = 2
+[PASS] K=1 EVEN 6-block exact custodial zero-mode residual ||-y'' + V y||_inf = 5.34553e-51
+Algebra check PASSED: [Ta,Ta]=Ta, [Ra,Ra]=Ra, [Ta,Ra]=0, max(T_perp^2) = 2
+K=0 EVEN (n=3) L eigenvalues: [0, 0, 2]
+K=0 ODD (n=2) L eigenvalues: [1, 1]
+K=1 EVEN (n=6) L eigenvalues: [1, 1, 1, 1, 1, 3]
+K=1 ODD (n=5) L eigenvalues: [0, 0, 2, 2, 2]
+K=2 EVEN (n=7) L eigenvalues: [0, 2, 2, 2, 2, 2, 4]
+K=2 ODD (n=6) L eigenvalues: [1, 1, 1, 3, 3, 3]

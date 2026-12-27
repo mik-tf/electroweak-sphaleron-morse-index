@@ -1,0 +1,25 @@
+=== BENCHMARK POINT CERTIFICATIONS (EXACT %a + OUTWARD RATIONALS + 8D SLAB ATTACHMENT) ===
+rho=14/10: PASS
+  a_hex=[0x1.4ec82245ffbc7p-2, 0x1.4ec82afe9ba4ep-2] a_out=[0.326935325, 0.326935456]
+  b_hex=[0x1.01fb017540c56p-1, 0x1.01fb050ad9741p-1] b_out=[0.503868146, 0.503868254]
+  pt_X0=[0x1.4ec82245ffbc7p-2, 0x1.4ec82afe9ba4ep-2] X1=[0x1.01fb017540c56p-1, 0x1.01fb050ad9741p-1] X2=[-0x1.5ef12f73eacc4p-1, -0x1.5ef11e7628766p-1] X3=[-0x1.5c3039c1f43bep-3, -0x1.5c30213899baap-3] X4=[0x1.f1f5d5f3c6355p-1, 0x1.f1f5db0c75c2dp-1] X5=[0x1.866dc25cd5053p-6, 0x1.866e04c68ab1bp-6] X6=[0x1.23e4240a1c485p-9, 0x1.23ee9b9d159bdp-9] X7=[0x1.6efad607c391bp-13, 0x1.6fb22b5c6e081p-13]
+  cov_slab=0/300 branch_attach=PASS (8/8 coords subset) slab_X0=[0x1.4eb0915118b25p-2, 0x1.4ef54384c79ep-2] X1=[0x1.01f39437f0f3dp-1, 0x1.0218f6bdf7e22p-1] X2=[-0x1.5f1eaa14a6943p-1, -0x1.5ecc0a2abab8ep-1] X3=[-0x1.5c7c11e7cde08p-3, -0x1.5bd50fa3240f9p-3] X4=[0x1.f1de2d837647dp-1, 0x1.f213c195c29afp-1] X5=[0x1.833dbc6ae3723p-6, 0x1.8925510e8657fp-6] X6=[0x1.2322fb0751edp-9, 0x1.249e8d4d32b7ep-9] X7=[0x1.3f7de1dbecb17p-13, 0x1.9cdb84d4fe0c7p-13]
+  E_hex=[0x1.da313a83b92ap+0, 0x1.eeac7e858105p+0] E_out=[1.85231, 1.93232]
+  c1_ub_hex=0x1.0bba97p+2 c1_ub_out<=4.18327 c1_piv4452_hex=0x1.cc4647e281246p-2 c1_piv4452_out>=0.4494 pt_min_hex=0x1.26f85f279cfbp+1 pt_min_out>=2.3044 ric_min_hex=0x1.7bb0c6dafb08ap-2 ric_min_out>=0.3707
+  RQ_hex=[-0x1.21ebe5de073c5p+0, -0x1.4c8a2f2bb24a9p-1] RQ_out=[-1.1326, -0.6494] mu0_dyadic=[-0x1.48p+1, -0x1.44p+1] (exact [-2.562500, -2.531250] mW^2, status=CERT_OK)
+rho=1558/1000: PASS
+  a_hex=[0x1.5bb81a16c98e1p-2, 0x1.5bb82109aa002p-2] a_out=[0.339569480, 0.339569585]
+  b_hex=[0x1.0fce2d081cc18p-1, 0x1.0fce2fbbbb9e4p-1] b_out=[0.530869872, 0.530869953]
+  pt_X0=[0x1.5bb81a16c98e1p-2, 0x1.5bb82109aa002p-2] X1=[0x1.0fce2d081cc18p-1, 0x1.0fce2fbbbb9e4p-1] X2=[-0x1.63b7e2cdf33ffp-1, -0x1.63b7d4bcff513p-1] X3=[-0x1.5363f434a7403p-3, -0x1.5363df9221277p-3] X4=[0x1.f55099635c5e5p-1, 0x1.f5509d6a7bd1ep-1] X5=[0x1.41ae834c43a3cp-6, 0x1.41aec2280d21cp-6] X6=[0x1.1a3f37dc63ddap-9, 0x1.1a482c2485774p-9] X7=[0x1.0f26990a363ddp-14, 0x1.104afbfe4655ep-14]
+  cov_slab=158/300 branch_attach=PASS (8/8 coords subset) slab_X0=[0x1.5b9d5031cb271p-2, 0x1.5be756013d519p-2] X1=[0x1.0fc5ee12a9ba9p-1, 0x1.0fecbaed778ap-1] X2=[-0x1.63e9856c688bbp-1, -0x1.638d520d7ad7fp-1] X3=[-0x1.53bb3b9393f5p-3, -0x1.52ff429e62ac3p-3] X4=[0x1.f5326a9ce279ap-1, 0x1.f5737ed813493p-1] X5=[0x1.3d8dab1623ccdp-6, 0x1.45695c031d8edp-6] X6=[0x1.1938ec6c732f8p-9, 0x1.1b40471c2bbaap-9] X7=[0x1.59309d2c23bcp-15, 0x1.7127c02272638p-14]
+  E_hex=[0x1.e0394c173fd86p+0, 0x1.f52ce585af19dp+0] E_out=[1.87587, 1.95772]
+  c1_ub_hex=0x1.0ab8c4p+2 c1_ub_out<=4.16753 c1_piv4452_hex=0x1.e5f2b9c03584cp-2 c1_piv4452_out>=0.4745 pt_min_hex=0x1.2799f2689b1bap+1 pt_min_out>=2.3093 ric_min_hex=0x1.7bc57267f93c4p-2 ric_min_out>=0.3708
+  RQ_hex=[-0x1.2214ea841608ap+0, -0x1.4b70ddaa5d8fdp-1] RQ_out=[-1.1332, -0.6473] mu0_dyadic=[-0x1.56p+1, -0x1.52p+1] (exact [-2.671875, -2.640625] mW^2, status=CERT_OK)
+rho=17/10: PASS
+  a_hex=[0x1.66ca406979c1fp-2, 0x1.66ca46635fce4p-2] a_out=[0.350380903, 0.350380993]
+  b_hex=[0x1.1c206f6ac77ccp-1, 0x1.1c20719c1061fp-1] b_out=[0.554934961, 0.554935027]
+  pt_X0=[0x1.66ca406979c1fp-2, 0x1.66ca46635fce4p-2] X1=[0x1.1c206f6ac77ccp-1, 0x1.1c20719c1061fp-1] X2=[-0x1.6767baebab22ep-1, -0x1.6767ae531a37cp-1] X3=[-0x1.4c6887dfd67b4p-3, -0x1.4c687528b3be8p-3] X4=[0x1.f79d851b1e7ecp-1, 0x1.f79d887ab81d9p-1] X5=[0x1.0d4235ed69a96p-6, 0x1.0d427293af80ep-6] X6=[0x1.12fa3aeac3916p-9, 0x1.130279d8b1cc2p-9] X7=[0x1.c210eaf213066p-16, 0x1.c5e2898088f71p-16]
+  cov_slab=299/300 branch_attach=PASS (8/8 coords subset) slab_X0=[0x1.66988f5e8d06cp-2, 0x1.66e873fb70affp-2] X1=[0x1.1c0129f06e7afp-1, 0x1.1c2994bdcf40fp-1] X2=[-0x1.67980f6f3f752p-1, -0x1.673126e8df9abp-1] X3=[-0x1.4cd75f5f8f97bp-3, -0x1.4c057dbff2284p-3] X4=[0x1.f77439b270b26p-1, 0x1.f7c32f927aa78p-1] X5=[0x1.0850a83f9e6ccp-6, 0x1.128b076e3a29fp-6] X6=[0x1.11890fcee15cep-9, 0x1.147fc1053699ep-9] X7=[-0x1.44268d33f4e8p-18, 0x1.ede07dbe894eep-15]
+  E_hex=[0x1.e54e75159a68bp+0, 0x1.faa216778a076p+0] E_out=[1.89572, 1.97904]
+  c1_ub_hex=0x1.09ceadp+2 c1_ub_out<=4.15324 c1_piv4452_hex=0x1.fcffa12865c22p-2 c1_piv4452_out>=0.4970 pt_min_hex=0x1.28448a0b81896p+1 pt_min_out>=2.3145 ric_min_hex=0x1.7bd1de599f2f4p-2 ric_min_out>=0.3709
+  RQ_hex=[-0x1.214ea33242e86p+0, -0x1.48e1f30e2cba2p-1] RQ_out=[-1.1302, -0.6423] mu0_dyadic=[-0x1.62p+1, -0x1.5cp+1] (exact [-2.765625, -2.718750] mW^2, status=CERT_OK)

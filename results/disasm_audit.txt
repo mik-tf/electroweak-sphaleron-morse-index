@@ -1,0 +1,7 @@
+=== COMPILER & DISASSEMBLY AUDIT ===
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+CFLAGS=-std=c99 -pedantic-errors -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin
+--- code/sph_cert_O2 ---
+FMA=0 hwsqrt=0 x87=0 libm=0
+--- code/sph_cert_O0 ---
+FMA=0 hwsqrt=0 x87=0 libm=0

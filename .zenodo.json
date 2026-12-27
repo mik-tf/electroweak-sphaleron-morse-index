@@ -1,0 +1,32 @@
+{
+  "title": "Certified Morse Index One of the Three-Dimensional SU(2)-Higgs Sphaleron for Mass Ratios in [1.4, 1.7]",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/electroweak-sphaleron-morse-index",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove that in static three-dimensional SU(2)-Higgs theory at zero Weinberg mixing angle, for every Higgs-to-W mass ratio rho = m_H / m_W in the closed interval [1.4, 1.7] (which contains the physical electroweak ratio near 1.55781), there exists a smooth Klinkhamer-Manton hedgehog sphaleron (A, phi) on R^3, locally unique within archived eight-dimensional shooting boxes across 300 exact rational slabs and glued continuously across all 299 shared rational junctions, which is a critical point of the energy on the affine space (A, phi) + H^1 and whose gauge-invariant second variation on H^1 modulo infinitesimal gauge transformations has exact physical Morse index 1 and exact physical kernel dimension 6. The unique simple unstable eigenvalue lies in the grand-spin K = 0 even-parity sector and satisfies mu_0(rho) in [-2.80, -0.6367] m_W^2 uniformly across [1.4, 1.7], with tighter certified dyadic brackets at rho in {1.4, 1.558, 1.7} attached to the continued branch by full eight-coordinate box containment. The six-dimensional physical kernel is spanned by the three translation modes (K = 1 odd) and three custodial isorotation modes (K = 1 even), while every other sector (K = 0 odd and all K &gt;= 2) is strictly positive at zero. The proof combines analytic spectral bridges, an exact symbolic SymPy verification of the angular-parity block matrices directly against the C source, a standalone zero-libm strict-C99 (with GCC x86-64 MXCSR extensions) directed-rounding interval certifier verified bit-identically at -O0 and -O2 with zero FMA instructions and 8/8 negative-control sabotage rejections, independent high-precision Python/Arb cross-checks, and a Lean 4 formalization checking separate algebraic identities (including unnormalized L-eigenbasis orthogonalization over Z[sqrt(2), sqrt(3)]), integer-to-ordered-ring K &gt;= 5 tail arithmetic, abstract ghost-splitting and codimension-1 index lemmas, and a conditional sector-summation theorem parameterized by an abstract witness structure.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "electroweak sphaleron",
+    "Klinkhamer-Manton sphaleron",
+    "Morse index",
+    "SU(2)-Higgs theory",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

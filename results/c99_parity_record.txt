@@ -1,0 +1,18 @@
+=== COMPILER & DISASSEMBLY AUDIT ===
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+CFLAGS=-std=c99 -pedantic-errors -Wall -Wextra -Werror -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -mno-80387 -fno-builtin
+--- code/sph_cert_O2 ---
+FMA=0 hwsqrt=0 x87=0 libm=0
+--- code/sph_cert_O0 ---
+FMA=0 hwsqrt=0 x87=0 libm=0
+
+=== -O0 == -O2 BIT-IDENTICAL PARITY CHECK (RAW %a CERTIFICATES) ===
+points: PASS (0 bytes diff)
+sabotage: PASS (0 bytes diff)
+slabs300 (300 raw %a slabs + 299 continuations + 3 benchmark attachments): PASS (0 bytes diff)
+11cad612f18e42c55a31e55d3e0fa269272cce8ef8fc68f8a710505cb0af4ab5  results/points_O0.txt
+11cad612f18e42c55a31e55d3e0fa269272cce8ef8fc68f8a710505cb0af4ab5  results/points_O2.txt
+7351bcda1536b8f531545141041eb6b8ad32b94ea13156df2e8d542b3d5e0387  results/sabotage_O0.txt
+7351bcda1536b8f531545141041eb6b8ad32b94ea13156df2e8d542b3d5e0387  results/sabotage_O2.txt
+8aaad273bd33b222729663a14014ce2ad446160e14f3df1fdfa56eb0acd3c940  results/slabs300_O0_all.txt
+8aaad273bd33b222729663a14014ce2ad446160e14f3df1fdfa56eb0acd3c940  results/slabs300_O2_all.txt

@@ -1,0 +1,4 @@
+=== UBSAN AUDIT (gcc -O1 -g -fsanitize=undefined -fno-sanitize-recover=all) ===
+ubsan --points: PASS (exit 0)
+ubsan --sabotage: PASS (exit 0)
+ubsan --slabs 300 0 5: PASS (exit 0)

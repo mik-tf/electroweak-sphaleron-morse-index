@@ -1,0 +1,7 @@
+Algebra check PASSED: [Ta,Ta]=Ta, [Ra,Ra]=Ra, [Ta,Ra]=0, max(T_perp^2) = 2
+[PASS] Directly parsed code/sph_blocks.h: ALL 10 matrices (K=0..5 even/odd, max_err=8.55e-50) and ALL 5 Q_{K,+-} (max_err=4.28e-50) match helicity projection (<1e-44)
+[PASS] 8/8 coordinate benchmark point-box containment verified against results/slabs300_O2_all.txt (slabs 0, 158, 299)
+[PASS] rho=14/10: a=0.326935390741 (da=4.1e-10) in C99_hex, b=0.503868199818 (db=8.2e-12) in C99_hex, E/(4pi v)=1.891877269 (dE=5.2e-12) in C99_hex, c1_sampled=4.115443 < c1_ub_c99=4.183264 (Arb K=5 margin vs c1_ub_c99=[0.268777488599343271273363701176434432136 +/- 6.28e-40]), mu0/mW^2=-2.55736351 (mesh_R12=2.7e-7, mesh_R16=2.7e-7, |R16-R12|=2.2e-8) in (-2.5625, -2.53125)
+[PASS] rho=1558/1000: a=0.339569532961 (da=4.2e-10) in C99_hex, b=0.530869912522 (db=9.6e-12) in C99_hex, E/(4pi v)=1.916341319 (dE=8.3e-12) in C99_hex, c1_sampled=4.098903 < c1_ub_c99=4.167527 (Arb K=5 margin vs c1_ub_c99=[0.284513830075783700960863701176434432136 +/- 6.28e-40]), mu0/mW^2=-2.66154202 (mesh_R12=3.0e-7, mesh_R16=3.0e-7, |R16-R12|=1.6e-8) in (-2.671875, -2.640625)
+[PASS] rho=17/10: a=0.350380948847 (da=4.3e-10) in C99_hex, b=0.554934993731 (db=1.1e-11) in C99_hex, E/(4pi v)=1.936915802 (dE=9.4e-12) in C99_hex, c1_sampled=4.0841 < c1_ub_c99=4.153239 (Arb K=5 margin vs c1_ub_c99=[0.298801540265603036898363701176434432136 +/- 6.28e-40]), mu0/mW^2=-2.7516648 (mesh_R12=3.3e-7, mesh_R16=3.3e-7, |R16-R12|=1.3e-8) in (-2.765625, -2.71875)
+=== ALL INDEPENDENT ARB / MPMATH CROSS-CHECKS PASSED ===
